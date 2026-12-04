@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 33.4 MB, 시간: 0.15 ms
+메모리: 10.2 MB, 시간: 0.02 ms
 
 ### 구분
 
@@ -12,7 +12,8 @@
 
 ### 채점결과
 
-<br/>정확성: 100.0<br/>합계: 100.0 / 100.0
+정확성: 100.0
+합계: 100.0 / 100.0
 
 ### 문제 설명
 
@@ -24,7 +25,7 @@
 
 <ul>
 <li>0 &lt; <code>array</code>의 길이 &lt; 100</li>
-<li>0&nbsp;≤&nbsp;<code>array</code>의 원소 &lt; 1000</li>
+<li>0 ≤ <code>array</code>의 원소 &lt; 1000</li>
 </ul>
 
 <hr>
@@ -77,4 +78,4 @@
 <p>※ 공지 - 2022년 10월 17일 제한 사항 및 테스트케이스가 수정되었습니다.</p>
 
 
-> 출처: 프로그래머스 코딩 테스트 연습, https://programmers.co.kr/learn/challenges
+> 출처: 프로그래머스 코딩 테스트 연습, https://school.programmers.co.kr/learn/challenges
